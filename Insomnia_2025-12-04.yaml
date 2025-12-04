@@ -1,0 +1,137 @@
+type: collection.insomnia.rest/5.0
+name: Sístemas Dístribuidos
+meta:
+  id: wrk_37b24cd9c67e4142bb6f36d0f446fa7f
+  created: 1764865624274
+  modified: 1764865624274
+collection:
+  - url: https://n1xf0ef2d6.execute-api.sa-east-1.amazonaws.com/STAGE1/tasks
+    name: Criar
+    meta:
+      id: req_ba416aaef8c64425a9b45758eb52f1a1
+      created: 1764865630682
+      modified: 1764870091568
+      isPrivate: false
+      sortKey: -1764865630682
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"tasks": "2",
+        	"titulo": "TESTE 2",
+        	"descricao": "TESTE",
+        	"data": "01/10/2025"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://n1xf0ef2d6.execute-api.sa-east-1.amazonaws.com/STAGE1/tasks
+    name: Atualizar
+    meta:
+      id: req_2b6fc319ee714a6bb7a2e23d99ed45ec
+      created: 1764865686416
+      modified: 1764870094375
+      isPrivate: false
+      sortKey: -1764789754280
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"tasks": "2",
+        	"titulo": "TESTE PUT",
+        	"descricao": "ESSE É UM TESTE PUT",
+        	"data": "01/10/2012"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://n1xf0ef2d6.execute-api.sa-east-1.amazonaws.com/STAGE1/tasks
+    name: listar
+    meta:
+      id: req_2c217ef72c924d30994a4e79ea8d2e04
+      created: 1764867743612
+      modified: 1764870042128
+      isPrivate: false
+      sortKey: -1764865630782
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+        id: pair_8678c55de6ef4193bd8df71842c8888c
+      - id: pair_02a52d0c841a48c1be4124ae76a5ddb3
+        name: Authorization
+        value: g5bMQtfZDK2SabmsL1bVJ4BuOEIrkVnX9GGBTJPn
+        disabled: false
+    authentication:
+      type: none
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://n1xf0ef2d6.execute-api.sa-east-1.amazonaws.com/STAGE1/tasks
+    name: Apagar
+    meta:
+      id: req_7dc85add515c4440898f1161fef1d448
+      created: 1764870110469
+      modified: 1764870115644
+      isPrivate: false
+      sortKey: -1764751816079
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"tasks": "2"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_f21907aea44f8630d878578a158e4a53bb7c8a39
+    created: 1764865624279
+    modified: 1764865624279
+environments:
+  name: Base Environment
+  meta:
+    id: env_f21907aea44f8630d878578a158e4a53bb7c8a39
+    created: 1764865624277
+    modified: 1764865624277
+    isPrivate: false
