@@ -104,3 +104,5 @@ export const handler = async (event) => {
   const out = await client.send(cmd);
   return out.Attributes;
 };
+
+console.log('olá');
